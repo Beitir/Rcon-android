@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rcon</string>
+    <string name="btn_connect">Подключиться</string>
+    <string name="btn_disconnect">Отключиться</string>
+    <string name="label_host">IP адрес</string>
+    <string name="label_password">Пароль</string>
+    <string name="label_port">Порт</string>
+    <string name="label_server_name">Имя сервера</string>
+    <string name="tab_console">Консоль</string>
+    <string name="tab_files">Файлы</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="tab_world">Мир</string>
+    <string name="theme_auto">Авто</string>
+    <string name="theme_dark">Темная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_oled">OLED</string>
+    <string name="title_language">Язык</string>
+    <string name="title_saved_connections">Сохраненные подключения</string>
+    <string name="title_theme">Тема</string>
+</resources>

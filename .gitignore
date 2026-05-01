@@ -1,0 +1,32 @@
+# Android standard gitignore
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizard.settings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+/google-services.json
+*.hprof
+
+# Built APKs
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Log files
+*.log
+
+# Android Studio
+.idea/
+!.idea/misc.xml
+!.idea/vcs.xml
+!.idea/copyright/

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rcon</string>
+    <string name="tab_console">Console</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_world">World</string>
+    <string name="tab_settings">Settings</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="label_server_name">Server Name</string>
+    <string name="label_host">IP Address</string>
+    <string name="label_port">Port</string>
+    <string name="label_password">Password</string>
+    <string name="title_saved_connections">Saved Connections</string>
+    <string name="title_theme">Theme</string>
+    <string name="title_language">Language</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_oled">OLED</string>
+    <string name="theme_auto">Auto</string>
+</resources>

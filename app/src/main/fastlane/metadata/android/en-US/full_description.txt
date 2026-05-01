@@ -1,0 +1,1 @@
+A clean, high-performance RCON client for Minecraft server administrators. Features include a full console with color support, secure server management, and built-in FTP file access. Built with Kotlin and Jetpack Compose. No trackers, no analytics. Developed by Beitir.

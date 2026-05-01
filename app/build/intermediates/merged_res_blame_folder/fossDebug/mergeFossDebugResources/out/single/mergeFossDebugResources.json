@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.beitir.gd.app-fossDebug-62:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.beitir.gd.app-main-66:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.beitir.gd.app-fossDebug-62:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.beitir.gd.app-main-66:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]
